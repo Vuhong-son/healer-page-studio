@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "notes": "Nang cap chat luong FFmpeg CQ 21 + tu don temp_variants khi khoi dong",
+  "version": "1.1.0",
+  "notes": "Tich hop Hidemium Local API (Map Page <-> Profile + Mo 1-Click + Auto dang Reels qua Hidemium CDP)",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-page-studio/main/app-update.zip",
-  "updatedAt": "2026-12-16T17:40:53.743Z"
+  "updatedAt": "2026-12-17T07:54:58.568Z"
 }
