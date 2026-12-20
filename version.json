@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "notes": "1-Click Lay Page tu Via Studio: tu dong quet Page tu Via LIVE va gan san Profile Hidemium (khong can Token)",
+  "version": "1.1.2",
+  "notes": "Fix /api/state sync-via-studio, them nut Kham Benh 1-Click (/api/health-check), Zero Silent Catch & Auto-Screenshot khi loi Hidemium",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-page-studio/main/app-update.zip",
-  "updatedAt": "2026-12-19T08:14:00.000Z"
+  "updatedAt": "2026-12-20T08:10:00.000Z"
 }
